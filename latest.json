@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-202611130543",
-  "url": "https://ivorojas.github.io/gelatina-2048-updates/bundles/1.0.0-202611130543.zip",
-  "checksum": "512b0f46832c1a0716ded889029858aea76b12ce6a09015274c0f03bf96c07f8",
-  "minNative": 2
+  "version": "1.0.0-202612272222",
+  "url": "https://ivorojas.github.io/gelatina-2048-updates/bundles/1.0.0-202612272222.zip",
+  "checksum": "cf02be0dafc768a439d73440e6177924db048ccd136899f801388d7857e81023",
+  "minNative": 3
 }
